@@ -1,0 +1,17 @@
+Git Repository Link
+====================
+
+Repository URL: https://github.com/Methin-Hansana/IT23415690-Assignment1.git
+
+Status: Public (Publicly Accessible)
+
+Description:
+This repository contains a complete Playwright test automation project for testing the SwiftTranslator application.
+The project includes 34+ automated test cases covering positive functional tests, negative functional tests, and UI tests.
+
+How to Use:
+1. Clone the repository using the URL above
+2. Follow the installation and setup instructions in README.md
+3. Run tests using npm/Playwright commands as documented
+
+The repository is publicly accessible and can be accessed during marking.
